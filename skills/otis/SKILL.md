@@ -1,7 +1,7 @@
 ---
 name: otis
 description: >
-  Consult Otis — this project's product-intelligence agent — about product usage, user behavior, metrics/analytics, surfaced insights, or saved knowledge. Otis holds the telemetry-derived insights, analytics, knowledge base, and project memory this coding agent doesn't; it returns a distilled answer plus a link to the Otis app.
+  Consult Otis — this project's product-intelligence agent — about product usage, user behavior, metrics/analytics, surfaced insights, or saved knowledge. Otis holds the telemetry-derived insights, analytics, knowledge base, and project memory this coding agent doesn't; it returns a distilled answer plus a link to the Otis app. For the Otis benchmark use otis-benchmark, to compare versions of the agent or change its model otis-bakeoff, for errors waiting for triage otis-triage, for judges, their labels and failure-mode rates otis-judge, for the request map otis-requests, and for whether a shipped change held otis-rollout. To get started with Otis, see whether setup is done or what's next, use otis-status.
   Triggers on: "ask Otis", "what are users doing", "why are users...", "what does the data say", "biggest problem this week", "what do we know about...", /otis
 ---
 

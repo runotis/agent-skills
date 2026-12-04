@@ -1,8 +1,8 @@
 ---
 name: otis-instrument
 description: >
-  Add Otis SDK instrumentation to the codebase based on analysis recommendations.
-  Triggers on: "instrument my code", "add Otis SDK", "add instrumentation", /otis-instrument
+  Add Otis SDK instrumentation to the codebase based on analysis recommendations: wrap AI calls, route tool calls through the SDK, and list what still bypasses it. Also declare outcome events, make Otis read a feature flag on every call, and classify a new call that changes data as a write tool in the manifest.
+  Triggers on: "instrument my code", "instrument this agent", "add Otis SDK", "add instrumentation", "outcome events", "read the feature flag on every call", "a new data-changing call", "the new world-changing call", /otis-instrument
 ---
 
 Call the Otis MCP tool `getOtisWorkflow` with `name: "instrument"`, then follow the instructions it returns. They are the current version of this workflow. Fetch them each time; do not work from an earlier copy.

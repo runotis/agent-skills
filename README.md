@@ -1,6 +1,6 @@
 # Otis agent skills
 
-These skills connect your coding agent to [Otis](https://www.runotis.com), the product analytics agent for AI applications. With them, your agent can ask Otis how your product is used. It can also instrument your app with the Otis SDK: choose what to measure, add the code, and check that data arrives.
+These skills connect your coding agent to [Otis](https://www.runotis.com), a workbench for agent evals. Otis tests your agent against what its users actually do, both before a change ships and in production. With these skills, your coding agent can instrument your agent with the Otis SDK, put the Otis benchmark in CI, compare models in a bake-off, triage failures, read your judges and request map, and ask Otis how your product is used.
 
 The skills use the open [Agent Skills](https://agentskills.io) format. They work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, and other agents that support it.
 
@@ -54,9 +54,17 @@ Then add the Otis MCP server at `https://app.runotis.com/mcp`. The command for e
 |-------|--------------|
 | `otis` | Asks Otis about product usage, metrics, and the insights Otis has found. |
 | `otis-analyze` | Profiles your codebase and recommends what to measure. |
-| `otis-instrument` | Installs the SDK, adds instrumentation, runs your tests, and opens one pull request. |
-| `otis-verify` | Checks the instrumentation and confirms that data is arriving. |
-| `otis-status` | Shows instrumentation progress for each measurement. |
+| `otis-instrument` | Installs the SDK, adds instrumentation, runs your tests, and opens one pull request. It also routes tool calls through the SDK. |
+| `otis-verify` | Checks the instrumentation and confirms that data is arriving. On a project that uses the benchmark, also reports what Otis records for it, and explains held outcome rates and late outcome evidence. |
+| `otis-status` | Says what's next for you, which is what Otis needs from you, on request, each morning or as a reminder. Says where things stand: every workflow in progress with its next step, and whether onboarding is done, from the setup steps on the Overview. Gives instrumentation progress. |
+| `otis-review-evals` | Reviews your hand-written evals against what users actually ask (what they cover and what they miss), writes a first eval file, adds a CI step that sends your suite's own results to Otis when you ask, and writes cases into your own runner. |
+| `otis-benchmark` | Puts the Otis benchmark in your CI, drafting each agent's benchmark manifest and first reviewing your own evals when you use the Otis app's prompt. A pull request that changes the agent then runs the agent against cases from production, and gets a comment and a commit status. Also explains a benchmark comment, runs the smoke subset or a climb on your machine, and moves the lockfile to the newest version. |
+| `otis-rollout` | Shows what a merged pull request did once it shipped: its reading on staging or production, and on production the observed change beside the change its benchmark comment predicted. Says which later reads, such as a feature-flag split or a deploy report, Otis cannot give yet. |
+| `otis-triage` | Shows the errors waiting for triage: the open issues, whether a check flagged an agent run or a task failed quietly, each with its status, its line and a link to the Otis app, and today's flagged turn behind a same-day push. Says which answer, Watch, Dismiss or Create test case, each issue can take in the Otis app, lists the patterns and failure modes waiting beside them, and says which requests, such as triaging a note, Otis cannot serve yet. |
+| `otis-judge` | Reads the judges your team chose for its failure modes: which clear their floors, why one is stuck below them or lapsed, which Otis has verified, and which any project member can mark tuned or archive in the Otis app, with the link. Says how many labels each judge needs and where to label runs for a failure mode, and which benchmark cases a judge that grades them needs labels on. Reads a signal's daily counts, and what changed on a day the count jumped. Says which requests, such as the blind draw or rubrics, Otis cannot serve yet. |
+| `otis-annotate` | Opens this week's agent runs to annotate, the first long annotation session or the Annotation room in the Otis app, with how many are left, and says what your comments found: the patterns ready to name and the failure modes waiting, which are answered in triage. Also opens the first failing case on a pull request. |
+| `otis-bakeoff` | Compares two to four versions of the agent on the Otis benchmark, such as the current model and a new release: declares the arms, opens the pull request that runs them, and explains its estimate and report. Also opens a pull request that changes the model. |
+| `otis-requests` | Reads one agent's request map in production: each request type's share, trend and outcomes, and what changed this week. Also shows what your agent can do, shows the severity class Otis gave each request type (changed on the type's page in the Otis app) and helps you name who decides (set on the Benchmark tab), and gives the weakest request type from the weekly outcome readout. Says which requests, such as a what-if, Otis cannot serve yet. |
 
 Describe the task to your agent in plain language, such as "analyze this repo with Otis". Your agent also chooses a skill on its own when your request matches it. For what each skill does in detail, see the [coding agents documentation](https://www.runotis.com/docs/integrations/coding-agents).
 

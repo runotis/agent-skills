@@ -1,8 +1,8 @@
 ---
 name: otis-verify
 description: >
-  Verify instrumentation correctness: run tests, lint, check for common mistakes, confirm spans are arriving.
-  Triggers on: "verify instrumentation", "check spans", "are spans arriving", /otis-verify
+  Verify instrumentation correctness: run tests, lint, check for common mistakes, confirm spans are arriving. On a project that uses the benchmark, also report what Otis records for it. Also explain held outcome rates, and late outcome evidence with whether to raise the outcome horizon.
+  Triggers on: "verify instrumentation", "check spans", "are spans arriving", "is Otis ready to record this agent", "why are our outcome rates held", "late outcome evidence", "raise the outcome horizon", /otis-verify
 ---
 
 Call the Otis MCP tool `getOtisWorkflow` with `name: "verify"`, then follow the instructions it returns. They are the current version of this workflow. Fetch them each time; do not work from an earlier copy.

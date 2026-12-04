@@ -1,8 +1,8 @@
 ---
 name: otis-status
 description: >
-  Show the current instrumentation status for this project: phase, per-lens progress, SDK installation state.
-  Triggers on: "instrumentation status", "what's instrumented", /otis-status
+  Say what's next for you: your tasks, then open work, alerts and numbers, and what is new since you last asked (graded benchmark runs, new tools and kinds of request, the weekly readout), on request, each morning or as a reminder at a set time. Also say where things stand: the project's open work, each piece with its state, its next step and who it waits on, what is in flight for one agent, and whether onboarding is done. Take questions about whether the agent is ready to release or about the launch readiness checklist, and say Otis cannot answer these yet. Give the instrumentation status; whether it is correct is otis-verify's.
+  Triggers on: "what's next", "where do things stand", "where does everything stand", "what's in flight", "are we done onboarding", "get started with Otis", "what does Otis need from me", "my Otis items", "what's new on Otis", "show my new Otis items each morning", "remind me of my Otis work at a set time", "is the agent ready to release", "launch readiness checklist", /otis-status
 ---
 
 Call the Otis MCP tool `getOtisWorkflow` with `name: "status"`, then follow the instructions it returns. They are the current version of this workflow. Fetch them each time; do not work from an earlier copy.
