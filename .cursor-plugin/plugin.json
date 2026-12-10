@@ -1,6 +1,6 @@
 {
   "name": "otis",
-  "version": "1.13.26",
+  "version": "1.13.28",
   "description": "Ask Otis how your product is used, and instrument your app with the Otis SDK. Includes the Otis MCP server connection and skills that analyze your codebase, add instrumentation, verify it, and report progress.",
   "author": {
     "name": "Otis",
