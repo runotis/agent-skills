@@ -1,7 +1,7 @@
 ---
 name: otis-judge
 description: >
-  Read the judges a team chose for its failure modes: which clear their floors, why a judge is stuck below them or lapsed, which Otis has verified, and which are ready to mark tuned or archive, with the link in the Otis app. Say how many labels each judge needs and where to label runs for a failure mode, explain the floors, and say where a judge, a check or a signal is built. Read a judge's weekly rate and any move, a signal's daily counts and what changed the day one jumped. Also say which benchmark cases a judge needs labels on, and take a judge or check that passed a case which later failed. The blind draw and rubrics are not served yet. Triage is otis-triage's; benchmark runs are otis-benchmark's.
+  Read the judges a team chose for its failure modes: which clear their floors, why a judge is stuck below them or lapsed, which Otis has verified, and which are ready to mark tuned or archive, with the link in the Otis app. Say how many labels each judge needs and where to label runs for a failure mode, explain the floors, and say where an AI judge, a code judge or a signal is built. Read a judge's weekly rate and any move, a signal's daily counts and what changed the day one jumped. Also say which benchmark cases a judge grades, and take a judge that passed a case which later failed. The blind draw and rubrics are not served yet. Triage is otis-triage's; benchmark runs are otis-benchmark's.
   Triggers on: "which judges clear their floors", "why did the judge lapse", "mark the judge as tuned", "archive the judge", "label runs for a failure mode", "build a judge", "judge floors", "the blind draw", "rubric contest", "failure-mode rate", "add a signal on Otis", "why did the signal count jump", /otis-judge
 ---
 

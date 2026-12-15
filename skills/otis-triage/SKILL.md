@@ -1,7 +1,7 @@
 ---
 name: otis-triage
 description: >
-  Triage what waits in Otis: issues, whether a check flagged an agent run or a task failed quietly, the patterns in the comments people leave on agent runs, and failure modes waiting for an answer. Show each one's line from counts and links, open today's flagged turn behind a time-sensitive issue, and say how each can be answered in the Otis app: Watch, Dismiss or Create test case. Also take requests to pin a failure or to draft failure modes from notes. Triage ends at the answer: a failure mode accepted with a check then waits for the team to set the check up in the Otis app. Building a judge and labelling runs for it are otis-judge's.
+  Triage what waits in Otis: issues, whether a judge flagged an agent run or a task failed quietly, the patterns in the comments people leave on agent runs, and failure modes waiting for an answer. Show each one's line from counts and links, open today's flagged turn behind a time-sensitive issue, and say how each can be answered in the Otis app: Watch, Dismiss or Create test case. Also take requests to pin a failure or to draft failure modes from notes. Triage ends at the answer: a failure mode accepted with a code judge then waits for the team to set the code judge up in the Otis app. Building a judge and labelling runs for it are otis-judge's.
   Triggers on: "show the errors waiting for triage", "open the triage tasks", "triage the new quiet-failure issues", "open today's flagged turn", "a time-sensitive issue", "same-day push", "issues", "quiet failures", "patterns in our comments", "pin a failure", "draft failure modes from my notes", /otis-triage
 ---
 
