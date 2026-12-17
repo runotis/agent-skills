@@ -1,7 +1,7 @@
 ---
 name: otis-analyze
 description: >
-  Analyze the codebase, build a profile, and recommend which Otis lenses apply for instrumentation.
+  Analyze the codebase, build a profile, find the events that say how the product's work ends, and suggest the measurements that fit.
   Triggers on: "analyze my codebase", "what lenses apply", "profile this repo", /otis-analyze
 ---
 
